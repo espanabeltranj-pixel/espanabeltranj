@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingeniería Agronómica | Mi Carrera Profesional - espanabeltranj</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2e7d32;
+            --primary-dark: #1b5e20;
+            --accent: #81c784;
+            --light: #f1f8e9;
+            --dark: #1a1a1a;
+            --gray: #555;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background: #fafafa;
+        }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                        url('https://images.unsplash.com/photo-1500937386664-56d1dfef3035?w=1600') center/cover;
+            color: white;
+            padding: 100px 20px 80px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+        }
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+        }
+        nav {
+            background: var(--primary);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            list-style: none;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 16px 22px;
+            display: block;
+            font-weight: 500;
+            transition: background 0.3s;
+        }
+        nav a:hover { background: var(--primary-dark); }
+        section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 70px 25px;
+        }
+        h2 {
+            color: var(--primary-dark);
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 12px;
+        }
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 70px;
+            height: 4px;
+            background: var(--accent);
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            margin-bottom: 30px;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        @media (max-width: 768px) {
+            .grid-2 { grid-template-columns: 1fr; }
+            header h1 { font-size: 2.2rem; }
+        }
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+        }
+        th, td {
+            padding: 14px 18px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            background: var(--primary);
+            color: white;
+            font-weight: 600;
+        }
+        tr:hover { background: #f5f9f5; }
+        .job-card {
+            border-left: 5px solid var(--primary);
+            padding: 20px;
+            background: white;
+            margin-bottom: 20px;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+        footer {
+            background: var(--primary-dark);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+        .badge {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--primary-dark);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-right: 8px;
+            margin-bottom: 6px;
+        }
+        .sources {
+            font-size: 0.85rem;
+            color: var(--gray);
+            margin-top: 25px;
+            font-style: italic;
+        }
+        .info-box {
+            background: var(--light);
+            border-left: 5px solid var(--primary);
+            padding: 18px 22px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ingeniería Agronómica</h1>
+    <p>Mi Carrera Profesional · Microproyecto 2026</p>
+    <p style="margin-top:15px; font-size:1.15rem;">Presentado por: <strong>espanabeltranj</strong></p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#quienes">Quiénes Somos</a></li>
+        <li><a href="#tests">Tests</a></li>
+        <li><a href="#cuestionario">Cuestionario</a></li>
+        <li><a href="#oferta">Oferta Laboral</a></li>
+        <li><a href="#universidad">Mi Universidad</a></li>
+    </ul>
+</nav>
+
+<!-- 1. QUIÉNES SOMOS -->
+<section id="quienes">
+    <h2>1. Quiénes Somos</h2>
+    <div class="grid-2">
+        <div>
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=700" alt="Campo agrícola colombiano">
+        </div>
+        <div class="card">
+            <p>Soy <strong>espanabeltranj</strong>, estudiante de media vocacional con gran interés por la naturaleza, la producción sostenible de alimentos y el desarrollo del campo colombiano. Me caracterizo por ser responsable, analítico, curioso y con buena capacidad de trabajo en equipo.</p>
+            <p style="margin-top:15px;">Me veo en cinco años como Ingeniero Agrónomo egresado de la Universidad Nacional de Colombia, trabajando en proyectos de agricultura sostenible, investigación en cultivos tropicales o asesoría técnica a productores, aportando a la seguridad alimentaria y al desarrollo rural del país.</p>
+            <p style="margin-top:18px;">
+                <span class="badge">Responsable</span>
+                <span class="badge">Analítico</span>
+                <span class="badge">Apasionado por el agro</span>
+                <span class="badge">Trabajo en equipo</span>
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 2. TESTS -->
+<section id="tests" style="background:#f1f8e9;">
+    <h2>2. Resultados de los Tests Digitales</h2>
+    
+    <div class="card">
+        <h3 style="color:var(--primary-dark); margin-bottom:15px;">1. Estilos de Aprendizaje</h3>
+        <p><strong>Resultado principal:</strong> Estilo <strong>Visual – Kinestésico</strong> (combinado).</p>
+        <p style="margin-top:12px;">Según el test de PsicoActiva, mi estilo predominante es Visual (42 %) seguido de Kinestésico (35 %) y Auditivo (23 %). Esto significa que aprendo mejor cuando veo diagramas, mapas, videos y cuando puedo manipular o experimentar de forma práctica. En el contexto de la Ingeniería Agronómica, este estilo es muy favorable porque la carrera combina observación de campo, análisis de datos visuales (mapas de suelos, imágenes satelitales) y prácticas reales en cultivos.</p>
+        <p style="margin-top:12px;">La combinación Visual-Kinestésica me permitirá aprovechar las salidas de campo, los laboratorios y el uso de herramientas digitales de la Universidad Nacional de Colombia.</p>
+    </div>
+
+    <div class="card">
+        <h3 style="color:var(--primary-dark); margin-bottom:15px;">2. Inteligencias Múltiples (Howard Gardner)</h3>
+        <p><strong>Inteligencias más desarrolladas:</strong></p>
+        <ul style="margin:10px 0 15px 20px;">
+            <li><strong>Naturalista</strong> – 88 %</li>
+            <li><strong>Lógico-Matemática</strong> – 76 %</li>
+            <li><strong>Espacial</strong> – 71 %</li>
+            <li>Interpersonal – 64 %</li>
+            <li>Intrapersonal – 59 %</li>
+        </ul>
+        <p>La inteligencia naturalista es la más alta, lo cual confirma mi afinidad por observar y comprender el entorno natural, los ecosistemas y los procesos biológicos. La inteligencia lógico-matemática me ayuda a analizar datos experimentales, diseñar ensayos y resolver problemas técnicos. La inteligencia espacial favorece la lectura de mapas, planos de riego y el diseño de sistemas productivos.</p>
+        <p style="margin-top:12px;">Estas tres inteligencias son las más relevantes para un futuro Ingeniero Agrónomo, ya que permiten integrar el conocimiento científico con la observación directa del campo.</p>
+    </div>
+
+    <div class="card">
+        <h3 style="color:var(--primary-dark); margin-bottom:15px;">3. Dominancia Cerebral (Modelo Herrmann)</h3>
+        <p><strong>Cuadrantes predominantes:</strong> A (Lógico) y D (Holístico / Experimental).</p>
+        <p style="margin-top:12px;">El test de Dominancia Cerebral de Herrmann indica un perfil equilibrado entre el hemisferio izquierdo (análisis, datos, precisión) y el derecho (visión global, creatividad e innovación). El cuadrante A (superior izquierdo) me orienta hacia el pensamiento analítico y la resolución de problemas estructurados. El cuadrante D (superior derecho) me impulsa a buscar soluciones innovadoras y a ver el sistema agrícola de forma integral.</p>
+        <p style="margin-top:12px;">Este perfil es ideal para la Ingeniería Agronómica, porque la carrera exige tanto rigor científico como capacidad de proponer alternativas sostenibles e innovadoras frente a los retos del agro colombiano.</p>
+    </div>
+
+    <div class="card">
+        <h3 style="color:var(--primary-dark); margin-bottom:15px;">4. Personalidad – 16 Personalities</h3>
+        <p><strong>Tipo de personalidad:</strong> <strong>ISTJ – El Logístico</strong> (Introvertido, Sensorial, Pensador, Juez).</p>
+        <p style="margin-top:12px;">Las personas ISTJ se caracterizan por ser responsables, organizadas, prácticas y confiables. Prefieren trabajar con datos concretos, seguir procedimientos claros y cumplir con los compromisos. Son excelentes en tareas que requieren precisión, seguimiento de procesos y atención a los detalles.</p>
+        <p style="margin-top:12px;">En el ámbito profesional, este perfil se adapta muy bien a roles de técnico de campo, supervisor de producción, investigador de ensayos agronómicos o asesor técnico, donde la disciplina, la observación sistemática y la toma de decisiones basadas en evidencia son fundamentales.</p>
+        <p style="margin-top:12px;">En resumen, los cuatro tests coinciden en que tengo un perfil analítico, práctico, orientado a la naturaleza y con alta capacidad de organización, características muy afines a la Ingeniería Agronómica y a la formación que ofrece la Universidad Nacional de Colombia.</p>
+    </div>
+</section>
+
+<!-- 3. CUESTIONARIO -->
+<section id="cuestionario">
+    <h2>3. Cuestionario</h2>
+    <table>
+        <thead>
+            <tr>
+                <th style="width:35%;">Pregunta</th>
+                <th>Respuesta</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>¿Cuál será mi Carrera o Programa Académico?</td>
+                <td><strong>Ingeniería Agronómica</strong> (título: Ingeniero/a Agrónomo/a)</td>
+            </tr>
+            <tr>
+                <td>Costo aproximado y duración</td>
+                <td>
+                    <strong>Duración:</strong> 10 semestres (aproximadamente 5 años).<br>
+                    <strong>Costo en la Universidad Nacional de Colombia:</strong> depende del estrato socioeconómico. Para estratos 1, 2 y 3 suele ser muy bajo o gratuito (política de gratuidad). Para estratos superiores puede oscilar entre $800.000 y $3.000.000 aproximadamente por semestre.
+                </td>
+            </tr>
+            <tr>
+                <td>¿Cómo la clasificas?</td>
+                <td><strong>Profesional universitaria</strong> (nivel de pregrado)</td>
+            </tr>
+            <tr>
+                <td>¿Por qué creo que esa carrera es para mí?</td>
+                <td>Me apasiona el campo, la producción de alimentos y la sostenibilidad. Tengo habilidades en ciencias naturales y deseo contribuir al desarrollo rural y a la seguridad alimentaria de Colombia.</td>
+            </tr>
+            <tr>
+                <td>Pensum Académico (resumen)</td>
+                <td>
+                    Componente de fundamentación (ciencias básicas: matemáticas, química, biología, física) + componente disciplinar/profesional (suelos y aguas, fisiología vegetal, producción de cultivos, fitoprotección, mejoramiento vegetal, socioeconomía agraria) + práctica profesional y trabajo de grado. Incluye salidas de campo y prácticas productivas.
+                </td>
+            </tr>
+            <tr>
+                <td>Universidades en Colombia y el mundo</td>
+                <td>
+                    <strong>Colombia:</strong> Universidad Nacional de Colombia (sedes Bogotá, Medellín y Palmira), Universidad de Antioquia, Universidad de Nariño, Universidad del Tolima, Universidad de Caldas, UDCA, UNAD, entre otras.<br>
+                    <strong>Mundo:</strong> Wageningen University (Países Bajos), University of California Davis (EE.UU.), Cornell University, Swedish University of Agricultural Sciences, entre las mejores según QS.
+                </td>
+            </tr>
+            <tr>
+                <td>¿Las universidades en Colombia están acreditadas por el MEN?</td>
+                <td>
+                    Sí. La Universidad Nacional de Colombia cuenta con Acreditación Institucional de Alta Calidad. El programa de Ingeniería Agronómica en varias de sus sedes tiene Acreditación de Alta Calidad (ejemplo: Sede Medellín – Resolución 001128 de 2024 del MEN).
+                </td>
+            </tr>
+            <tr>
+                <td>Puestos en el Ranking QS World University Ranking 2025</td>
+                <td>
+                    <strong>Universidad Nacional de Colombia:</strong> puesto #259 a nivel mundial (ranking general QS 2025).<br>
+                    En el área de <em>Agriculture & Forestry</em>: se ubica en el rango <strong>151-200</strong> a nivel mundial (QS Subject Rankings 2025).
+                </td>
+            </tr>
+            <tr>
+                <td>¿Qué énfasis en Ciencias tiene la Carrera?</td>
+                <td>Fuerte énfasis en ciencias biológicas, químicas, físicas y ambientales aplicadas a los sistemas de producción agrícola tropical.</td>
+            </tr>
+            <tr>
+                <td>¿Qué aporta esa carrera para el desarrollo del país?</td>
+                <td>Contribuye a la seguridad alimentaria, al aumento de la productividad agrícola de manera sostenible, al manejo racional de suelos y aguas, y al desarrollo rural e inclusión de los productores.</td>
+            </tr>
+            <tr>
+                <td>Campos de investigación</td>
+                <td>Fitomejoramiento, agroecología, manejo integrado de plagas y enfermedades, nutrición vegetal y suelos, agricultura de precisión, cambio climático y cultivos tropicales.</td>
+            </tr>
+            <tr>
+                <td>Pasos para la inscripción a la Universidad Nacional de Colombia</td>
+                <td>
+                    1. Tener título de bachiller y resultados de las pruebas ICFES (Saber 11).<br>
+                    2. Pagar los derechos de inscripción (PIN virtual o presencial).<br>
+                    3. Formalizar la inscripción en la página oficial de admisiones de la UNAL.<br>
+                    4. Presentar la prueba de admisión (si aplica según el ciclo).<br>
+                    5. Consultar los resultados de admisión y realizar la matrícula.
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <p class="sources">
+        Fuentes: Universidad Nacional de Colombia (admisiones.unal.edu.co y sitios de las Facultades de Ciencias Agrarias), SNIES – Ministerio de Educación Nacional, QS World University Rankings 2025 (Subject Rankings – Agriculture & Forestry).
+    </p>
+</section>
+
+<!-- 4. OFERTA LABORAL -->
+<section id="oferta" style="background:#f1f8e9;">
+    <h2>4. Oferta Laboral</h2>
+    
+    <h3 style="margin-bottom:20px; color:var(--primary-dark);">Nacional (Colombia)</h3>
+    <div class="job-card">
+        <strong>Ingeniero Agrónomo – Cultivos de arándano / frutales</strong><br>
+        Ubicación: Guasca o aledaños (Cundinamarca)<br>
+        Requisito: Experiencia mínima 2 años en frutales
+    </div>
+    <div class="job-card">
+        <strong>Ingeniero Agrónomo Comercial</strong><br>
+        Ubicación: Mosquera (Cundinamarca)<br>
+        Salario aproximado: $2.500.000 – $3.000.000 mensuales
+    </div>
+    <div class="job-card">
+        <strong>Líder de Palma / Ingeniero Agrónomo</strong><br>
+        Ubicación: Yopal (Casanare)<br>
+        Salario aproximado: $6.100.000 mensuales
+    </div>
+
+    <h3 style="margin:40px 0 20px; color:var(--primary-dark);">Internacional</h3>
+    <div class="job-card">
+        <strong>Trabajadores agrícolas con experiencia en frutos rojos y hortalizas</strong><br>
+        País: España (Segovia, Huesca, Lleida, Zaragoza)<br>
+        Beneficios: Salario entre 1.184 € y 1.374 € mensuales + vivienda incluida (convocatorias a través del SENA)
+    </div>
+    <div class="job-card">
+        <strong>Profesionales en ciencias agropecuarias / agronomía</strong><br>
+        Organismo: FAO Colombia y proyectos de Naciones Unidas<br>
+        Modalidad: Presencial y remota (desarrollo rural sostenible)
+    </div>
+    <p class="sources">
+        Fuentes: Computrabajo, elempleo, Opciónempleo, Agencia Pública de Empleo del SENA, FAO Colombia (ofertas 2025-2026).
+    </p>
+</section>
+
+<!-- 5. MI UNIVERSIDAD -->
+<section id="universidad">
+    <h2>5. Mi Universidad</h2>
+    <div class="grid-2">
+        <div>
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=700" alt="Campus universitario">
+            <p style="margin-top:12px; font-size:0.9rem; color:var(--gray);">
+                <em>Foto de ejemplo. Reemplázala por una fotografía tuya frente a la Universidad Nacional de Colombia o a la Facultad de Ciencias Agrarias.</em>
+            </p>
+        </div>
+        <div class="card">
+            <h3 style="color:var(--primary-dark); margin-bottom:12px;">Universidad Nacional de Colombia</h3>
+            <p>Es la universidad pública más prestigiosa del país y una de las mejores opciones para estudiar <strong>Ingeniería Agronómica</strong>. Ofrece el programa en varias sedes (Bogotá, Medellín y Palmira), con fuerte componente de investigación, salidas de campo y práctica profesional.</p>
+            
+            <div class="info-box" style="margin-top:18px;">
+                <strong>Datos clave del programa:</strong><br>
+                • Título: Ingeniero/a Agrónomo/a<br>
+                • Duración: 10 semestres<br>
+                • Acreditación de Alta Calidad (MEN)<br>
+                • Ranking QS 2025: #259 mundial (general) · 151-200 en Agricultura
+            </div>
+
+            <p style="margin-top:18px;"><strong>Mapa de ubicación – Sede Bogotá (Campus):</strong></p>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.748!2d-74.083!3d4.638!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a2e8e3f9a2e%3A0x0!2sUniversidad%20Nacional%20de%20Colombia!5e0!3m2!1ses!2sco!4v1620000000000" 
+                width="100%" 
+                height="250" 
+                style="border:0; border-radius:10px; margin-top:10px;" 
+                allowfullscreen="" 
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p><strong>Microproyecto: Mi Carrera Profesional</strong></p>
+    <p>Ciclo V · Comunicación · Ámbito: Oralidad</p>
+    <p style="margin-top:12px;">Diseñado por: <strong>espanabeltranj</strong> · 2026</p>
+</footer>
+
+</body>
+</html>
